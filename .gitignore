@@ -1,0 +1,11 @@
+# Generated certificates, private keys, and local library
+library/
+*.pfx
+*.p12
+*.cer
+*.crt
+*.pem
+*.key
+*.pvk
+*.zip
+logs/
